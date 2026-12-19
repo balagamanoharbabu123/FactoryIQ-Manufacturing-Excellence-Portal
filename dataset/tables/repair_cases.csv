@@ -1,0 +1,11 @@
+﻿id,created_at,updated_at,project,rma,technician,diagnosis,cost,approval,activities,final_test,outbound,status
+1,2026-12-18 07:16:31,2026-12-18 07:16:31,1,1,Technician,Replace capacitor,450.0,Pending,,,,Quoted
+2,2026-12-18 07:16:31,2026-12-18 07:16:31,2,2,Technician,Replace capacitor,450.0,Pending,,,,Quoted
+3,2026-12-18 07:16:31,2026-12-18 07:16:31,3,3,Technician,Replace capacitor,450.0,Pending,,,,Quoted
+4,2026-12-18 07:16:31,2026-12-18 07:16:31,4,4,Technician,Replace capacitor,450.0,Pending,,,,Quoted
+5,2026-12-18 07:16:31,2026-12-18 07:16:31,5,5,Technician,Replace capacitor,450.0,Pending,,,,Quoted
+6,2026-12-18 07:16:31,2026-12-18 07:16:31,6,6,Technician,Replace capacitor,450.0,Pending,,,,Quoted
+7,2026-12-18 07:16:31,2026-12-18 07:16:31,7,7,Technician,Replace capacitor,450.0,Pending,,,,Quoted
+8,2026-12-18 07:16:31,2026-12-18 07:16:31,8,8,Technician,Replace capacitor,450.0,Pending,,,,Quoted
+9,2026-12-18 07:16:31,2026-12-18 07:16:31,9,9,Technician,Replace capacitor,450.0,Pending,,,,Quoted
+10,2026-12-18 07:16:31,2026-12-18 07:16:31,10,10,Technician,Replace capacitor,450.0,Pending,,,,Quoted

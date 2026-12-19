@@ -1,0 +1,11 @@
+﻿id,created_at,updated_at,project,defect,affected,containment,owner,evidence,status
+1,2026-12-18 07:16:31,2026-12-18 07:16:31,1,1,Lot 1,Quarantine lot,Inspector,,Contained
+2,2026-12-18 07:16:31,2026-12-18 07:16:31,2,2,Lot 2,Quarantine lot,Inspector,,Contained
+3,2026-12-18 07:16:31,2026-12-18 07:16:31,3,3,Lot 3,Quarantine lot,Inspector,,Contained
+4,2026-12-18 07:16:31,2026-12-18 07:16:31,4,4,Lot 4,Quarantine lot,Inspector,,Contained
+5,2026-12-18 07:16:31,2026-12-18 07:16:31,5,5,Lot 5,Quarantine lot,Inspector,,Contained
+6,2026-12-18 07:16:31,2026-12-18 07:16:31,6,6,Lot 6,Quarantine lot,Inspector,,Contained
+7,2026-12-18 07:16:31,2026-12-18 07:16:31,7,7,Lot 7,Quarantine lot,Inspector,,Contained
+8,2026-12-18 07:16:31,2026-12-18 07:16:31,8,8,Lot 8,Quarantine lot,Inspector,,Contained
+9,2026-12-18 07:16:31,2026-12-18 07:16:31,9,9,Lot 9,Quarantine lot,Inspector,,Contained
+10,2026-12-18 07:16:31,2026-12-18 07:16:31,10,10,Lot 10,Quarantine lot,Inspector,,Contained

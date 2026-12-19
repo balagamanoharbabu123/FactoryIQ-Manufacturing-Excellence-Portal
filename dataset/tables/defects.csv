@@ -1,0 +1,21 @@
+﻿id,created_at,updated_at,project,work_order,category,station,severity,engineer,date,description,escaped,status
+1,2026-12-18 07:16:31,2026-12-18 07:16:31,1,1,Solder bridge,SMT,Major,Inspector,2026-09-10,Visual nonconformity,No,Open
+2,2026-12-18 07:16:31,2026-12-18 07:16:31,2,2,Alignment,SMT,Major,Inspector,2026-09-11,Visual nonconformity,No,Open
+3,2026-12-18 07:16:31,2026-12-18 07:16:31,3,3,Open circuit,SMT,Major,Inspector,2026-09-12,Visual nonconformity,No,Open
+4,2026-12-18 07:16:31,2026-12-18 07:16:31,4,4,Solder bridge,SMT,Major,Inspector,2026-09-13,Visual nonconformity,No,Open
+5,2026-12-18 07:16:31,2026-12-18 07:16:31,5,5,Scratch,SMT,Major,Inspector,2026-09-14,Visual nonconformity,No,Open
+6,2026-12-18 07:16:31,2026-12-18 07:16:31,6,6,Solder bridge,SMT,Major,Inspector,2026-09-07,Visual nonconformity,No,Open
+7,2026-12-18 07:16:31,2026-12-18 07:16:31,7,7,Alignment,SMT,Major,Inspector,2026-09-16,Visual nonconformity,No,Open
+8,2026-12-18 07:16:31,2026-12-18 07:16:31,8,8,Open circuit,SMT,Major,Inspector,2026-09-17,Visual nonconformity,No,Open
+9,2026-12-18 07:16:31,2026-12-18 07:16:31,9,9,Solder bridge,SMT,Major,Inspector,2026-09-18,Visual nonconformity,No,Open
+10,2026-12-18 07:16:31,2026-12-18 07:16:31,10,10,Scratch,SMT,Major,Inspector,2026-09-19,Visual nonconformity,No,Open
+11,2026-12-18 07:16:31,2026-12-18 07:16:31,11,11,Solder bridge,SMT,Major,Inspector,2026-09-20,Visual nonconformity,No,Open
+12,2026-12-18 07:16:31,2026-12-18 07:16:31,12,12,Alignment,SMT,Major,Inspector,2026-09-13,Visual nonconformity,No,Open
+13,2026-12-18 07:16:31,2026-12-18 07:16:31,13,13,Open circuit,SMT,Major,Inspector,2026-09-22,Visual nonconformity,No,Open
+14,2026-12-18 07:16:31,2026-12-18 07:16:31,14,14,Solder bridge,SMT,Major,Inspector,2026-09-23,Visual nonconformity,No,Open
+15,2026-12-18 07:16:31,2026-12-18 07:16:31,15,15,Scratch,SMT,Major,Inspector,2026-09-24,Visual nonconformity,No,Open
+16,2026-12-18 07:16:31,2026-12-18 07:16:31,1,16,Solder bridge,SMT,Major,Inspector,2026-09-25,Visual nonconformity,No,Open
+17,2026-12-18 07:16:31,2026-12-18 07:16:31,2,17,Alignment,SMT,Major,Inspector,2026-09-26,Visual nonconformity,No,Open
+18,2026-12-18 07:16:31,2026-12-18 07:16:31,3,18,Open circuit,SMT,Major,Inspector,2026-09-27,Visual nonconformity,No,Open
+19,2026-12-18 07:16:31,2026-12-18 07:16:31,4,19,Solder bridge,SMT,Major,Inspector,2026-09-28,Visual nonconformity,No,Open
+20,2026-12-18 07:16:31,2026-12-18 07:16:31,5,20,Scratch,SMT,Major,Inspector,2026-09-29,Visual nonconformity,No,Open

@@ -1,0 +1,11 @@
+﻿id,created_at,updated_at,name,contact,lead_days,performance,status
+1,2026-12-18 07:16:31,2026-12-18 07:16:31,Meridian,sales@example.com,6,97.0,Active
+2,2026-12-18 07:16:31,2026-12-18 07:16:31,Delta,sales@example.com,7,96.0,Active
+3,2026-12-18 07:16:31,2026-12-18 07:16:31,Nilo,sales@example.com,8,95.0,Active
+4,2026-12-18 07:16:31,2026-12-18 07:16:31,Keystone,sales@example.com,9,94.0,Active
+5,2026-12-18 07:16:31,2026-12-18 07:16:31,Halo,sales@example.com,10,93.0,Active
+6,2026-12-18 07:16:31,2026-12-18 07:16:31,Core,sales@example.com,11,92.0,Active
+7,2026-12-18 07:16:31,2026-12-18 07:16:31,Axis,sales@example.com,12,91.0,Active
+8,2026-12-18 07:16:31,2026-12-18 07:16:31,Lotus,sales@example.com,13,90.0,Active
+9,2026-12-18 07:16:31,2026-12-18 07:16:31,Star,sales@example.com,14,89.0,Active
+10,2026-12-18 07:16:31,2026-12-18 07:16:31,Summit,sales@example.com,15,88.0,Active

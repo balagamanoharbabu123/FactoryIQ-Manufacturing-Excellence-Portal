@@ -1,0 +1,11 @@
+﻿id,created_at,updated_at,project,product,reason,description,engineer,return_tracking,evidence,status
+1,2026-12-18,2026-12-18 07:16:31,1,Board 1,Power,Intermittent reset,Technician,RT1,,Approved
+2,2026-12-04,2026-12-18 07:16:31,2,Board 2,Power,Intermittent reset,Technician,RT2,,Approved
+3,2026-11-20,2026-12-18 07:16:31,3,Board 3,Power,Intermittent reset,Technician,RT3,,Approved
+4,2026-11-06,2026-12-18 07:16:31,4,Board 4,Power,Intermittent reset,Technician,RT4,,Approved
+5,2026-10-23,2026-12-18 07:16:31,5,Board 5,Power,Intermittent reset,Technician,RT5,,Approved
+6,2026-10-09,2026-12-18 07:16:31,6,Board 6,Power,Intermittent reset,Technician,RT6,,Approved
+7,2026-09-25,2026-12-18 07:16:31,7,Board 7,Power,Intermittent reset,Technician,RT7,,Approved
+8,2026-09-11,2026-12-18 07:16:31,8,Board 8,Power,Intermittent reset,Technician,RT8,,Approved
+9,2026-08-28,2026-12-18 07:16:31,9,Board 9,Power,Intermittent reset,Technician,RT9,,Approved
+10,2026-08-14,2026-12-18 07:16:31,10,Board 10,Power,Intermittent reset,Technician,RT10,,Approved

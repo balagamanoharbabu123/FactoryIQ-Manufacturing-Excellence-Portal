@@ -1,0 +1,16 @@
+﻿id,created_at,updated_at,project,name,auditor,date,checklist,findings,actions,calibration,gage_rr,status
+1,2026-12-18 07:16:31,2026-12-18 07:16:31,1,Line readiness,Quality,2026-12-18,Check records and calibration,,,,,Scheduled
+2,2026-12-18 07:16:31,2026-12-18 07:16:31,2,Line readiness,Quality,2026-12-19,Check records and calibration,,,,,Scheduled
+3,2026-12-18 07:16:31,2026-12-18 07:16:31,3,Line readiness,Quality,2026-12-20,Check records and calibration,,,,,Scheduled
+4,2026-12-18 07:16:31,2026-12-18 07:16:31,4,Line readiness,Quality,2026-12-21,Check records and calibration,,,,,Scheduled
+5,2026-12-18 07:16:31,2026-12-18 07:16:31,5,Line readiness,Quality,2026-12-22,Check records and calibration,,,,,Scheduled
+6,2026-12-18 07:16:31,2026-12-18 07:16:31,6,Line readiness,Quality,2026-12-23,Check records and calibration,,,,,Scheduled
+7,2026-12-18 07:16:31,2026-12-18 07:16:31,7,Line readiness,Quality,2026-12-24,Check records and calibration,,,,,Scheduled
+8,2026-12-18 07:16:31,2026-12-18 07:16:31,8,Line readiness,Quality,2026-12-25,Check records and calibration,,,,,Scheduled
+9,2026-12-18 07:16:31,2026-12-18 07:16:31,9,Line readiness,Quality,2026-12-26,Check records and calibration,,,,,Scheduled
+10,2026-12-18 07:16:31,2026-12-18 07:16:31,10,Line readiness,Quality,2026-12-27,Check records and calibration,,,,,Scheduled
+11,2026-12-18 07:16:31,2026-12-18 07:16:31,11,Line readiness,Quality,2026-12-28,Check records and calibration,,,,,Scheduled
+12,2026-12-18 07:16:31,2026-12-18 07:16:31,12,Line readiness,Quality,2026-12-29,Check records and calibration,,,,,Scheduled
+13,2026-12-18 07:16:31,2026-12-18 07:16:31,13,Line readiness,Quality,2026-12-30,Check records and calibration,,,,,Scheduled
+14,2026-12-18 07:16:31,2026-12-18 07:16:31,14,Line readiness,Quality,2026-12-31,Check records and calibration,,,,,Scheduled
+15,2026-12-18 07:16:31,2026-12-18 07:16:31,15,Line readiness,Quality,2027-01-01,Check records and calibration,,,,,Scheduled

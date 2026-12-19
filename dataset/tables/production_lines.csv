@@ -1,0 +1,6 @@
+﻿id,created_at,updated_at,name,facility,capacity,constraint_note,changeover_minutes,transfer,status
+1,2026-12-18 07:16:31,2026-12-18 07:16:31,SMT 1,1,1200,,25,,Active
+2,2026-12-18 07:16:31,2026-12-18 07:16:31,SMT 2,2,1200,,25,,Active
+3,2026-12-18 07:16:31,2026-12-18 07:16:31,SMT 3,3,1200,,25,,Active
+4,2026-12-18 07:16:31,2026-12-18 07:16:31,SMT 4,4,1200,,25,,Active
+5,2026-12-18 07:16:31,2026-12-18 07:16:31,SMT 5,5,1200,,25,,Active

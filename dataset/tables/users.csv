@@ -1,0 +1,14 @@
+﻿id,created_at,updated_at,name,email,role,customer,status
+1,2026-12-18 07:16:16,2026-12-18 07:16:16,Admin,admin@factoryiq.test,1,,Active
+2,2026-12-18 07:16:16,2026-12-18 07:16:16,Customer,customer@factoryiq.test,2,1,Active
+3,2026-12-18 07:16:17,2026-12-18 07:16:17,Engineering,engineering@factoryiq.test,3,,Active
+4,2026-12-18 07:16:17,2026-12-18 07:16:17,Projects,projects@factoryiq.test,4,,Active
+5,2026-12-18 07:16:18,2026-12-18 07:16:18,Production,production@factoryiq.test,5,,Active
+6,2026-12-18 07:16:19,2026-12-18 07:16:19,Operator,operator@factoryiq.test,6,,Active
+7,2026-12-18 07:16:20,2026-12-18 07:16:20,Quality,quality@factoryiq.test,7,,Active
+8,2026-12-18 07:16:21,2026-12-18 07:16:21,Inspector,inspector@factoryiq.test,8,,Active
+9,2026-12-18 07:16:23,2026-12-18 07:16:23,Supply,supply@factoryiq.test,9,,Active
+10,2026-12-18 07:16:25,2026-12-18 07:16:25,Logistics,logistics@factoryiq.test,10,,Active
+11,2026-12-18 07:16:27,2026-12-18 07:16:27,Service,service@factoryiq.test,11,,Active
+12,2026-12-18 07:16:29,2026-12-18 07:16:29,Technician,technician@factoryiq.test,12,,Active
+13,2026-12-18 07:16:31,2026-12-18 07:16:31,Helix,helix@factoryiq.test,2,2,Active

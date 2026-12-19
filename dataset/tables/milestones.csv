@@ -1,0 +1,31 @@
+﻿id,created_at,updated_at,project,name,owner,planned,actual,dependency,critical,delay_reason,status
+1,2026-12-18 07:16:31,2026-12-18 07:16:31,1,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+2,2026-12-18 07:16:31,2026-12-18 07:16:31,1,Release,Quality,2027-01-01,,1,Yes,,In Progress
+3,2026-12-18 07:16:31,2026-12-18 07:16:31,2,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+4,2026-12-18 07:16:31,2026-12-18 07:16:31,2,Release,Quality,2027-01-02,,3,Yes,,In Progress
+5,2026-12-18 07:16:31,2026-12-18 07:16:31,3,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+6,2026-12-18 07:16:31,2026-12-18 07:16:31,3,Release,Quality,2027-01-03,,5,Yes,,In Progress
+7,2026-12-18 07:16:31,2026-12-18 07:16:31,4,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+8,2026-12-18 07:16:31,2026-12-18 07:16:31,4,Release,Quality,2026-12-15,,7,Yes,Material hold,Delayed
+9,2026-12-18 07:16:31,2026-12-18 07:16:31,5,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+10,2026-12-18 07:16:31,2026-12-18 07:16:31,5,Release,Quality,2027-01-05,,9,Yes,,In Progress
+11,2026-12-18 07:16:31,2026-12-18 07:16:31,6,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+12,2026-12-18 07:16:31,2026-12-18 07:16:31,6,Release,Quality,2026-12-15,2026-12-13,11,Yes,,Completed
+13,2026-12-18 07:16:31,2026-12-18 07:16:31,7,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+14,2026-12-18 07:16:31,2026-12-18 07:16:31,7,Release,Quality,2027-01-07,,13,Yes,,In Progress
+15,2026-12-18 07:16:31,2026-12-18 07:16:31,8,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+16,2026-12-18 07:16:31,2026-12-18 07:16:31,8,Release,Quality,2027-01-08,,15,Yes,,In Progress
+17,2026-12-18 07:16:31,2026-12-18 07:16:31,9,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+18,2026-12-18 07:16:31,2026-12-18 07:16:31,9,Release,Quality,2027-01-09,,17,Yes,,In Progress
+19,2026-12-18 07:16:31,2026-12-18 07:16:31,10,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+20,2026-12-18 07:16:31,2026-12-18 07:16:31,10,Release,Quality,2026-12-15,,19,Yes,Material hold,Delayed
+21,2026-12-18 07:16:31,2026-12-18 07:16:31,11,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+22,2026-12-18 07:16:31,2026-12-18 07:16:31,11,Release,Quality,2027-01-11,,21,Yes,,In Progress
+23,2026-12-18 07:16:31,2026-12-18 07:16:31,12,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+24,2026-12-18 07:16:31,2026-12-18 07:16:31,12,Release,Quality,2026-12-15,2026-12-13,23,Yes,,Completed
+25,2026-12-18 07:16:31,2026-12-18 07:16:31,13,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+26,2026-12-18 07:16:31,2026-12-18 07:16:31,13,Release,Quality,2027-01-13,,25,Yes,,In Progress
+27,2026-12-18 07:16:31,2026-12-18 07:16:31,14,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+28,2026-12-18 07:16:31,2026-12-18 07:16:31,14,Release,Quality,2027-01-14,,27,Yes,,In Progress
+29,2026-12-18 07:16:31,2026-12-18 07:16:31,15,Pilot build,Engineering,2026-07-01,2026-06-30,,Yes,,Completed
+30,2026-12-18 07:16:31,2026-12-18 07:16:31,15,Release,Quality,2027-01-15,,29,Yes,,In Progress

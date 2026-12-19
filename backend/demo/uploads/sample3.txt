@@ -1,0 +1,2 @@
+Vector sensor / Rev 1
+Verify component polarity before final inspection.
