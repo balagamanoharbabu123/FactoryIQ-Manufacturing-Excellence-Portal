@@ -74,6 +74,14 @@ Use separate browser profiles for concurrent roles. Sign-out and password change
 
 The catalog creates 38 relational tables. Each @ field is a foreign key with an ORM relationship named field_ref. Customer → projects ← facility. Project → milestones, work orders, records, quality, materials, service and documents. Work order → production and inspections. Defect → NCR → CAPA. Supplier → PO → PO lines → inventory item → movements. RMA → repairs. Document → versions and approvals. Role → users → notifications. Historical audit entries use a resource name plus record ID so snapshots survive a deletion. Some identifiers such as carrier tracking, shipment order reference, engineer names and owner names are text. Use numeric IDs for linked fields.
 
+## Screenshots
+<img width="960" height="441" alt="Screenshot 2026-12-19 115729" src="https://github.com/user-attachments/assets/43a61c62-8b9f-4aca-990c-7390365aab74" />
+<img width="960" height="443" alt="Screenshot 2026-12-19 115611" src="https://github.com/user-attachments/assets/04adba89-7f42-44a8-a77d-68e0a18bffc4" />
+<img width="960" height="441" alt="Screenshot 2026-12-19 115626" src="https://github.com/user-attachments/assets/22133c6e-3a34-44a1-ac9e-2ece587a0f52" />
+<img width="960" height="445" alt="Screenshot 2026-12-19 115655" src="https://github.com/user-attachments/assets/62f158fb-1907-4a48-9f7a-35cdf5fc27bb" />
+<img width="960" height="441" alt="Screenshot 2026-12-19 115715" src="https://github.com/user-attachments/assets/fdee5e41-2938-4ba5-89d5-8ef83366fe7c" />
+
+
 ## API guide
 
 POST /api/auth/login with JSON {"email":"admin@factoryiq.test","password":"FactoryIQ!2026"}. Copy the returned token into Authorize in Swagger. GET /api/auth/me lists allowed resources and their fields. Generic routes take the exact underscore table name from the catalog. GET /api/projects?page=1&limit=10&q=Orion&sort=name&desc=false is an example. POST /api/projects creates, GET /api/projects/1 reads, PUT /api/projects/1 replaces writable fields, DELETE /api/projects/1 deletes when unreferenced. For PUT, use only the fields listed in the catalog, excluding IDs and timestamps. The users endpoint also accepts password. Uploaded documents and financial or stock movement history have deletion restrictions. See /docs for special routes. GET /api/analytics/executive returns the role-scoped operational rows for browser calculations.
